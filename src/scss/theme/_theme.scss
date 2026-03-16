@@ -1,0 +1,80 @@
+@import "./font";
+@import "./loading";
+@import "./animation";
+@import "./custom";
+@import "./scrollCue";
+@import "./swiperProgress";
+
+html, body, main {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.fr-view {
+  img {
+    max-width: 100% !important;
+    height: auto;
+    border-radius: 1rem;
+  }
+
+  strong {
+    font-weight: bold;
+  }
+
+  .MsoNormal img {
+    max-width: 240px;
+  }
+
+  p {
+    font-weight: 300;
+    font-size: 1.2rem;
+    line-height: 1.7;
+
+    @media (max-width: 768px) {
+      font-size: 14px;
+        line-height: 1.7;
+    }
+  }
+
+  ul, ol {
+    font-weight: 300;
+    font-size: 1.3rem;
+    line-height: 1.5;
+
+    margin-left: 1.5rem;
+    margin-bottom: 1.5rem;
+    list-style: disc;
+
+    @media (max-width: 768px) {
+      font-size: 14px;
+      line-height: 1.7;
+    }
+  }
+
+  a[href] {
+    @apply text-primary;
+    text-decoration: none;
+    transition: all 0.3s ease-in-out;
+    font-weight: 500;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  h2 {
+    font-size:1.5rem;
+    font-weight: 500;
+    line-height: 1.5;
+    margin-bottom: .5rem;
+    margin-top: .5rem;
+  }
+
+    h3 {
+        font-size:1.2rem;
+        font-weight: 500;
+        line-height: 1.2;
+        margin-bottom: .5rem;
+        margin-top: .5rem;
+    }
+}

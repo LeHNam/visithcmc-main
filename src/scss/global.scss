@@ -1,0 +1,115 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import "~swiper/css";
+@import "~swiper/css/pagination";
+@import "~swiper/css/autoplay";
+@import "~swiper/css/effect-fade";
+
+@import "~react-photo-album/rows.css";
+@import "~yet-another-react-lightbox/styles.css";
+@import "~yet-another-react-lightbox/plugins/thumbnails.css";
+
+@import './theme/theme';
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+
+  // hide scrollbar for webkit browsers
+    &::-webkit-scrollbar {
+        display: none;
+    }
+    &::-webkit-scrollbar-thumb {
+        background: transparent;
+    }
+}
+
+.icon-white svg path {
+  stroke: #fff;
+}
+
+.icon-black svg path {
+  stroke: #000;
+}
+
+.max-w-container {
+  width: calc(100% + (100vw - 101.5%)/2);
+}
+
+@media (min-width: 1300px) {
+  .slider-center > .swiper-wrapper {
+    justify-content: center;
+  }
+}
+
+.fr-view-mini {
+  p {
+    font-width: 400;
+  }
+  ul {
+    @apply pt-4;
+    @apply space-y-2;
+    li {
+      @apply flex gap-2;
+
+      img {
+        width: 24px;
+        height: 24px;
+        border-radius: 50%;
+      }
+    }
+  }
+}
+
+.react-photo-album--image {
+  @apply object-cover rounded-lg transition-all duration-200 hover:scale-105;
+}
+
+.btn-white {
+  @apply  text-white border border-solid border-gray-300 hover:bg-gray-100 hover:text-black;
+}
+
+.pagination-down {
+  padding-bottom: 3rem;
+  .swiper-pagination {
+    bottom: 0;
+  }
+}
+
+.normal-pagination {
+  .swiper-pagination {
+    bottom: -2rem;
+    left: 0;
+    right: 0;
+    text-align: center;
+    width: 60%;
+    margin: auto;
+
+    &-bullet {
+      width: auto;
+      flex: 1;
+      height: 2px;
+      margin: 0 !important;
+      background-color: #ccc;
+      opacity: 1;
+      border-radius: 0;
+
+      &.swiper-pagination-bullet-active {
+        background-color: red;
+      }
+    }
+  }
+}
+
+.btn-icon {
+  @apply bg-gray-50 rounded-full p-2;
+}
+
+@media (max-width: 1024px) {
+  .month {
+    min-width: 140px;
+    padding: 14px 0;
+  }  
+}

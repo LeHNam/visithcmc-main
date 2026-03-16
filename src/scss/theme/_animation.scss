@@ -1,0 +1,49 @@
+.animated {
+    animation-duration: 0.5s;
+    animation-fill-mode: both;
+}
+
+.mySlideInUp {
+    animation-name: mySlideInUp;
+}
+
+@keyframes mySlideInUp {
+    from {
+        transform: translate3d(0, 100%, 0);
+        visibility: visible;
+    }
+
+    to {
+        transform: translate3d(0, 0, 0);
+    }
+}
+
+.mySlideInDown {
+    animation-name: mySlideInDown;
+}
+
+@keyframes mySlideInDown {
+    from {
+        transform: translate3d(0, -100%, 0);
+        visibility: visible;
+    }
+
+    to {
+        transform: translate3d(0, 0, 0);
+    }
+}
+
+.mySlideOutUp {
+    animation-name: mySlideOutUp;
+}
+
+@keyframes mySlideOutUp {
+    from {
+        transform: translate3d(0, 0, 0);
+    }
+
+    to {
+        visibility: hidden;
+        transform: translate3d(0, -100%, 0);
+    }
+}
