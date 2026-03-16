@@ -22,9 +22,6 @@ The `pages/api` directory is mapped to `/api/*`. Files in this directory are tre
 
 This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
 
-## Learn More
-[Abbreviation_Master_Hofu_Factory_with_Remarks_略号マスタ_防府工場_備考有_20250220_2 - Abbreviation_Master_Hofu_Factory_with_Remarks_略号マスタ_防府工場_備考有_20250220_2.csv](..%2F..%2FDownloads%2FAbbreviation_Master_Hofu_Factory_with_Remarks_%E7%95%A5%E5%8F%B7%E3%83%9E%E3%82%B9%E3%82%BF_%E9%98%B2%E5%BA%9C%E5%B7%A5%E5%A0%B4_%E5%82%99%E8%80%83%E6%9C%89_20250220_2%20-%20Abbreviation_Master_Hofu_Factory_with_Remarks_%E7%95%A5%E5%8F%B7%E3%83%9E%E3%82%B9%E3%82%BF_%E9%98%B2%E5%BA%9C%E5%B7%A5%E5%A0%B4_%E5%82%99%E8%80%83%E6%9C%89_20250220_2.csv)
-To learn more about Next.js, take a look at the following resources:
 
 - [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
 - [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
